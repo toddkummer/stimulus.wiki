@@ -1,5 +1,3 @@
-# Parent-Child Controllers
-
 This fork of [Stimulus](https://github.com/hotwired/stimulus) introduces the ability to connect controllers with a parent-child relationship. It mimics the declarative style of targets, classes, and values.
 
 ## Definitions
