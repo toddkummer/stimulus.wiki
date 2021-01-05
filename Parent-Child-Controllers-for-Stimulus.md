@@ -39,3 +39,18 @@ The parent is available as `this.parent` regardless of the name specified.
 Always use camelCase to specify parent and child names, since they map directly to properties on your controller. The names must match the controller identifier of the related controller.
 
 For example, if the child the SearchResultController, then the identifier of the controller in the html is `search-result` and the child name is `searchResult`.
+
+
+## Callbacks
+
+Before and after callbacks are available for the registration of both parent and child controllers.
+
+To perform logic when a child is registered with a parent component, define either of the following methods on the parent, where `[name]` corresponds to the child's name:
+
+- `before[name]ChildRegistration(childController)`
+- `after[name]ChildRegistration(childController)`
+
+To perform logic when a parent is registered with a child component, define either of the following methods on the child:
+
+- `beforeParentRegistration(parentController)`
+- `afterParentRegistration(parentController)`
